@@ -22,9 +22,16 @@ namespace sommer_al.Pages
     /// </summary>
     public partial class Client : Page
     {
+        private Users currentUser;
         public Client(Users user, string role)
         {
+            currentUser = user;
             InitializeComponent();
+        }
+
+        private void ButtonShoes_Click(object sender, RoutedEventArgs e)
+        {
+            NavigationService.Navigate(new ProductsList(currentUser));
         }
     }
 }

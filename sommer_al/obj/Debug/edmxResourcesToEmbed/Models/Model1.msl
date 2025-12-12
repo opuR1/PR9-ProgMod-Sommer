@@ -1,6 +1,6 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <Mapping Space="C-S" xmlns="http://schemas.microsoft.com/ado/2009/11/mapping/cs">
-  <EntityContainerMapping StorageEntityContainer="Хранилище ProgramModPR5ModelContainer" CdmEntityContainer="ProgramModPR5Entities1">
+  <EntityContainerMapping StorageEntityContainer="Хранилище ProgramModPR5ModelContainer" CdmEntityContainer="ProgramModPR5Entities2">
     <EntitySetMapping Name="Clients">
       <EntityTypeMapping TypeName="ProgramModPR5Model.Clients">
         <MappingFragment StoreEntitySet="Clients">

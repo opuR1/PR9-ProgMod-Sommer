@@ -81,7 +81,7 @@ namespace sommer_al.Pages
                 string hashedPassword = Hash.HashPassword(tbPassword.Password);
                 bool isEmployee = chkIsEmployee.IsChecked ?? false;
 
-                using (var context = ProgramModPR5Entities1.GetContext())
+                using (var context = ProgramModPR5Entities2.GetContext())
                 {
                     // Проверка существования email
                     if (context.Users.Any(u => u.Email == tbEmail.Text.Trim()))

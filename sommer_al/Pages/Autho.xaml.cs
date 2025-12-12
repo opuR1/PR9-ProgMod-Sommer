@@ -109,7 +109,7 @@ namespace sommer_al.Pages
             int RoleType = isEmployee == true ? 1 : 2;
             string HashedPassword = Hash.HashPassword(password);
 
-            ProgramModPR5Entities1 db = ProgramModPR5Entities1.GetContext();
+            ProgramModPR5Entities2 db = ProgramModPR5Entities2.GetContext();
 
             var user = db.Users.Where(x => x.Email == login && x.Password == HashedPassword && RoleType == x.RoleID).FirstOrDefault();
 

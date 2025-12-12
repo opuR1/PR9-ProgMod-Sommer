@@ -33,10 +33,9 @@ namespace sommer_al.Pages
         }
         private void DisplayUserInfo()
         {
-            // Получаем приветствие в зависимости от времени суток
             string greeting = TimeServices.GetGreeting();
             tbGreeting.Text = greeting + "!";
-            ProgramModPR5Entities1 db = ProgramModPR5Entities1.GetContext();
+            ProgramModPR5Entities2 db = ProgramModPR5Entities2.GetContext();
 
             var Employeer = db.Employees.Where(e => e.UserID == currentUser.UserID && e.Email == currentUser.Email).FirstOrDefault();
 
@@ -57,6 +56,11 @@ namespace sommer_al.Pages
         {
             Users user = currentUser;
             NavigationService.Navigate(new EmployeesList(user));
+        }
+
+        private void ButtonShoes_Click(object sender, RoutedEventArgs e)
+        {
+            NavigationService.Navigate(new ProductsList(currentUser));
         }
     }
 }

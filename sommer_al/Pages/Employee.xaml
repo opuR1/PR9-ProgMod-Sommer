@@ -12,6 +12,7 @@
             <TextBlock x:Name="tbGreeting" FontSize="16" FontWeight="Bold" Margin="0,0,0,10" HorizontalAlignment="Center"/>
             <TextBlock x:Name="tbUserName" FontSize="20" Margin="0,0,0,20" HorizontalAlignment="Center"/>
             <Button x:Name="ButtonEmployees" Margin="5,15,5,5" Content="Сотрудники" Click="ButtonEmployees_Click"/>
+            <Button x:Name="ButtonShoes" Margin="5,15,5,5" Content="Ассортимент" Click="ButtonShoes_Click"/>
         </StackPanel>
     </Grid>
 </Page>

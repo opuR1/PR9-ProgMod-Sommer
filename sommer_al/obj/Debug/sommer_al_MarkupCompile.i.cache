@@ -4,17 +4,17 @@
 winexe
 C#
 .cs
-G:\ПрограмМод\PR8-ProgMod-Sommer-master\sommer_al\obj\Debug\
+C:\3 курс\ПрограмМод\PR9-ProgMod-Sommer\sommer_al\obj\Debug\
 sommer_al
 none
 false
 DEBUG;TRACE
-G:\ПрограмМод\PR8-ProgMod-Sommer-master\sommer_al\App.xaml
-6760576459
+C:\3 курс\ПрограмМод\PR9-ProgMod-Sommer\sommer_al\App.xaml
+9-1464975115
 2-1223955081
-381214055029
-18-1544051945
-MainWindow.xaml;Pages\Autho.xaml;Pages\Client.xaml;Pages\Employee.xaml;Pages\EmployeesList.xaml;Pages\Registration.xaml;
+41-1976114009
+18-1283809409
+MainWindow.xaml;Pages\Autho.xaml;Pages\Client.xaml;Pages\EditEmployeePage.xaml;Pages\Employee.xaml;Pages\EmployeesList.xaml;Pages\ProductEdit.xaml;Pages\ProductsList.xaml;Pages\Registration.xaml;
 
 True
 

@@ -13,16 +13,18 @@ namespace sommer_al.Models
     using System.Data.Entity;
     using System.Data.Entity.Infrastructure;
     
-    public partial class ProgramModPR5Entities1 : DbContext
+    public partial class ProgramModPR5Entities2 : DbContext
     {
-        public ProgramModPR5Entities1()
-            : base("name=ProgramModPR5Entities1")
+        public ProgramModPR5Entities2()
+            : base("name=ProgramModPR5Entities2")
         {
         }
-        public static ProgramModPR5Entities1 GetContext()
+
+        public static ProgramModPR5Entities2 GetContext()
         {
-            return new ProgramModPR5Entities1();
+            return new ProgramModPR5Entities2();
         }
+
         protected override void OnModelCreating(DbModelBuilder modelBuilder)
         {
             throw new UnintentionalCodeFirstException();
